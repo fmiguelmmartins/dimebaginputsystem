@@ -219,7 +219,6 @@ Vector4<T> Vector4<T>::operator+(const Vector4& other) const
     };
 }
 
-// Here we can modify the object directly with += and -=
 template <VectorType T>
 Vector4<T>& Vector4<T>::operator+=(const Vector4& other)
 {

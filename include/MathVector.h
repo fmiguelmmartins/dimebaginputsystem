@@ -21,11 +21,8 @@ struct Vector2
 {
     T x, y;
 
-    // Don't modify the object directly with + and -
     Vector2 operator-(const Vector2& other) const;
     Vector2 operator+(const Vector2& other) const;
-
-    // Here we can modify the object directly with += and -=
     Vector2& operator+=(const Vector2& other);
     Vector2& operator-=(const Vector2& other);
 };
@@ -37,18 +34,14 @@ struct Vector3
 {
     T x, y, z;
 
-    // Don't modify the object directly with + and -
     Vector3 operator-(const Vector3& other) const;
     Vector3 operator+(const Vector3& other) const;
-
-    // Here we can modify the object directly with += and -=
     Vector3& operator+=(const Vector3& other);
     Vector3& operator-=(const Vector3& other);
 
     // Multiplication by scalar
     Vector3 operator*(T scalar) const;
     Vector3& operator*=(T scalar);
-
 
     [[nodiscard]]
     Vector3<float> normalize() const;
@@ -73,11 +66,8 @@ struct Vector4
 {
     T x, y, z, w;
 
-    // Don't modify the object directly with + and -
     Vector4 operator-(const Vector4& other) const;
     Vector4 operator+(const Vector4& other) const;
-
-    // Here we can modify the object directly with += and -=
     Vector4& operator+=(const Vector4& other);
     Vector4& operator-=(const Vector4& other);
 
